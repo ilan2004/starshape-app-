@@ -1,0 +1,30 @@
+
+> starshapeteammanager@1.0.0 test
+> jest DashboardScreen
+
+FAIL src/screens/__tests__/DashboardScreen.test.tsx
+  ΓùÅ Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'EventEmitter')
+
+      1 | import { createClient, SupabaseClient } from '@supabase/supabase-js';
+      2 | import AsyncStorage from '@react-native-async-storage/async-storage';
+    > 3 | import Constants from 'expo-constants';
+        | ^
+      4 |
+      5 | // Get Supabase configuration from environment variables
+      6 | // In Expo, use Constants.expoConfig.extra for environment variables
+
+      at Object.EventEmitter (node_modules/expo-modules-core/src/EventEmitter.ts:22:77)
+      at Object.require (node_modules/expo-modules-core/src/index.ts:6:1)
+      at Object.require (node_modules/expo-constants/src/Constants.ts:10:1)
+      at Object.require (src/config/supabase.ts:3:1)
+      at Object.require (src/services/CoreProjectService.ts:6:1)
+      at Object.require (src/screens/DashboardScreen.tsx:27:1)
+      at Object.require (src/screens/__tests__/DashboardScreen.test.tsx:8:1)
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        5.349 s
+Ran all test suites matching DashboardScreen.

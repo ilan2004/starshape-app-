@@ -1,0 +1,1069 @@
+
+> starshapeteammanager@1.0.0 test
+> jest DashboardScreen
+
+FAIL src/screens/__tests__/DashboardScreen.test.tsx (6.461 s)
+  DashboardScreen
+    Loading State
+      ΓêÜ should show loading indicator initially (554 ms)
+      ΓêÜ should call getTeamStatus on mount (20 ms)
+    Header
+      ├ù should render header title (1027 ms)
+      ├ù should show working count in header (1014 ms)
+      ├ù should show correct working count when no one is working (1008 ms)
+    Task Statistics
+      ΓêÜ should display active tasks count (62 ms)
+      ΓêÜ should display completed tasks this week (61 ms)
+      ΓêÜ should display total weekly hours (62 ms)
+    Team Members
+      ΓêÜ should render section title (59 ms)
+      ΓêÜ should render all team member cards (61 ms)
+      ΓêÜ should render member names (59 ms)
+    Real-time Updates
+      ΓêÜ should subscribe to updates on mount (21 ms)
+      ΓêÜ should unsubscribe on unmount (18 ms)
+      ΓêÜ should update UI when subscription callback is called (127 ms)
+    Pull to Refresh
+      ΓêÜ should call getTeamStatus when handleRefresh is triggered (11 ms)
+    Error Handling
+      ΓêÜ should show alert when loading fails (64 ms)
+      ΓêÜ should show empty state when no data is available (60 ms)
+    Last Updated Timestamp
+      ΓêÜ should display last updated time (62 ms)
+    Empty Team
+      ├ù should handle empty team members array (1008 ms)
+
+  ΓùÅ DashboardScreen ΓÇ║ Header ΓÇ║ should render header title
+
+    Unable to find an element with text: Team Dashboard
+
+    <View>
+      <LinearGradient />
+      <View
+        pointerEvents="none"
+      >
+        <RNSVGSvgView>
+          <RNSVGGroup>
+            <RNSVGDefs>
+              <RNSVGRadialGradient />
+              <RNSVGRadialGradient />
+              <RNSVGRadialGradient />
+            </RNSVGDefs>
+            <RNSVGRect />
+            <RNSVGRect />
+            <RNSVGRect />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+      </View>
+      <RCTScrollView
+        testID="dashboard-screen"
+      >
+        <RCTRefreshControl />
+        <View>
+          <View
+            testID="dashboard-header"
+          >
+            <View>
+              <View>
+                <View>
+                  <RNCMaskedView>
+                    <View
+                      pointerEvents="none"
+                    >
+                      <Text>
+                        Starshape
+                      </Text>
+                    </View>
+                    <LinearGradient>
+                      <Text
+                        style={
+                          {
+                            "opacity": 0,
+                          }
+                        }
+                      >
+                        Starshape
+                      </Text>
+                    </LinearGradient>
+                  </RNCMaskedView>
+                </View>
+              </View>
+              <View>
+                <View>
+                  <View>
+                    <View />
+                    <Text>
+                      Core Projects
+                    </Text>
+                    <View />
+                  </View>
+                  <View>
+                    <Text>
+                      No core projects yet
+                    </Text>
+                    <Text>
+                      Tap + to add a core project, or add one from the Tasks page
+                    </Text>
+                    <View
+                      accessible={true}
+                      testID="add-core-project-cta"
+                    >
+                      <Text>
+                        Add core project
+                      </Text>
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Active tasks
+                      </Text>
+                      <Text>
+                        5
+                      </Text>
+                    </View>
+                    <View>
+                      <Text>
+                        Completed this week
+                      </Text>
+                      <Text>
+                        12
+                      </Text>
+                    </View>
+                    <View>
+                      <Text>
+                        Total weekly hours
+                      </Text>
+                      <Text>
+                        75.0
+                        h
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+          <View>
+            <View>
+              <View />
+              <Text>
+                Team Members
+              </Text>
+              <View />
+            </View>
+            <View
+              accessible={true}
+              testID="member-card-user-1"
+            >
+              <View>
+                <View>
+                  <View>
+                    <LinearGradient>
+                      <Text>
+                        JD
+                      </Text>
+                    </LinearGradient>
+                    <View
+                      testID="member-card-user-1-working-indicator"
+                    >
+                      <View />
+                    </View>
+                  </View>
+                  <View>
+                    <Text>
+                      John Doe
+                    </Text>
+                    <Text>
+                      Working now
+                    </Text>
+                  </View>
+                </View>
+                <View>
+                  <View>
+                    <Text>
+                      Weekly Hours
+                    </Text>
+                    <Text>
+                      25.0
+                       / 
+                      30
+                      h
+                    </Text>
+                  </View>
+                  <View>
+                    <View>
+                      <LinearGradient />
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Almost there
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              accessible={true}
+              testID="member-card-user-2"
+            >
+              <View>
+                <View>
+                  <View>
+                    <LinearGradient>
+                      <Text>
+                        JS
+                      </Text>
+                    </LinearGradient>
+                  </View>
+                  <View>
+                    <Text>
+                      Jane Smith
+                    </Text>
+                    <Text>
+                      Not working
+                    </Text>
+                  </View>
+                </View>
+                <View>
+                  <View>
+                    <Text>
+                      Weekly Hours
+                    </Text>
+                    <Text>
+                      30.0
+                       / 
+                      30
+                      h
+                    </Text>
+                  </View>
+                  <View>
+                    <View>
+                      <LinearGradient />
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Γ£ô Target met
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              accessible={true}
+              testID="member-card-user-3"
+            >
+              <View>
+                <View>
+                  <View>
+                    <LinearGradient>
+                      <Text>
+                        BJ
+                      </Text>
+                    </LinearGradient>
+                    <View
+                      testID="member-card-user-3-working-indicator"
+                    >
+                      <View />
+                    </View>
+                  </View>
+                  <View>
+                    <Text>
+                      Bob Johnson
+                    </Text>
+                    <Text>
+                      Working now
+                    </Text>
+                  </View>
+                </View>
+                <View>
+                  <View>
+                    <Text>
+                      Weekly Hours
+                    </Text>
+                    <Text>
+                      20.0
+                       / 
+                      30
+                      h
+                    </Text>
+                  </View>
+                  <View>
+                    <View>
+                      <LinearGradient />
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Below target
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+          <Text>
+            Last updated: 
+            04:00:00 PM
+          </Text>
+        </View>
+      </RCTScrollView>
+    </View>
+
+      85 |       const { getByText } = render(<DashboardScreen />);
+      86 |
+    > 87 |       await waitFor(() => {
+         |                    ^
+      88 |         expect(getByText('Team Dashboard')).toBeTruthy();
+      89 |       });
+      90 |     });
+
+      at Object.<anonymous> (src/screens/__tests__/DashboardScreen.test.tsx:87:20)
+      at asyncGeneratorStep (node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at Object.<anonymous> (node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+
+  ΓùÅ DashboardScreen ΓÇ║ Header ΓÇ║ should show working count in header
+
+    Unable to find an element with text: 2 of 3 working now
+
+    <View>
+      <LinearGradient />
+      <View
+        pointerEvents="none"
+      >
+        <RNSVGSvgView>
+          <RNSVGGroup>
+            <RNSVGDefs>
+              <RNSVGRadialGradient />
+              <RNSVGRadialGradient />
+              <RNSVGRadialGradient />
+            </RNSVGDefs>
+            <RNSVGRect />
+            <RNSVGRect />
+            <RNSVGRect />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+      </View>
+      <RCTScrollView
+        testID="dashboard-screen"
+      >
+        <RCTRefreshControl />
+        <View>
+          <View
+            testID="dashboard-header"
+          >
+            <View>
+              <View>
+                <View>
+                  <RNCMaskedView>
+                    <View
+                      pointerEvents="none"
+                    >
+                      <Text>
+                        Starshape
+                      </Text>
+                    </View>
+                    <LinearGradient>
+                      <Text
+                        style={
+                          {
+                            "opacity": 0,
+                          }
+                        }
+                      >
+                        Starshape
+                      </Text>
+                    </LinearGradient>
+                  </RNCMaskedView>
+                </View>
+              </View>
+              <View>
+                <View>
+                  <View>
+                    <View />
+                    <Text>
+                      Core Projects
+                    </Text>
+                    <View />
+                  </View>
+                  <View>
+                    <Text>
+                      No core projects yet
+                    </Text>
+                    <Text>
+                      Tap + to add a core project, or add one from the Tasks page
+                    </Text>
+                    <View
+                      accessible={true}
+                      testID="add-core-project-cta"
+                    >
+                      <Text>
+                        Add core project
+                      </Text>
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Active tasks
+                      </Text>
+                      <Text>
+                        5
+                      </Text>
+                    </View>
+                    <View>
+                      <Text>
+                        Completed this week
+                      </Text>
+                      <Text>
+                        12
+                      </Text>
+                    </View>
+                    <View>
+                      <Text>
+                        Total weekly hours
+                      </Text>
+                      <Text>
+                        75.0
+                        h
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+          <View>
+            <View>
+              <View />
+              <Text>
+                Team Members
+              </Text>
+              <View />
+            </View>
+            <View
+              accessible={true}
+              testID="member-card-user-1"
+            >
+              <View>
+                <View>
+                  <View>
+                    <LinearGradient>
+                      <Text>
+                        JD
+                      </Text>
+                    </LinearGradient>
+                    <View
+                      testID="member-card-user-1-working-indicator"
+                    >
+                      <View />
+                    </View>
+                  </View>
+                  <View>
+                    <Text>
+                      John Doe
+                    </Text>
+                    <Text>
+                      Working now
+                    </Text>
+                  </View>
+                </View>
+                <View>
+                  <View>
+                    <Text>
+                      Weekly Hours
+                    </Text>
+                    <Text>
+                      25.0
+                       / 
+                      30
+                      h
+                    </Text>
+                  </View>
+                  <View>
+                    <View>
+                      <LinearGradient />
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Almost there
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              accessible={true}
+              testID="member-card-user-2"
+            >
+              <View>
+                <View>
+                  <View>
+                    <LinearGradient>
+                      <Text>
+                        JS
+                      </Text>
+                    </LinearGradient>
+                  </View>
+                  <View>
+                    <Text>
+                      Jane Smith
+                    </Text>
+                    <Text>
+                      Not working
+                    </Text>
+                  </View>
+                </View>
+                <View>
+                  <View>
+                    <Text>
+                      Weekly Hours
+                    </Text>
+                    <Text>
+                      30.0
+                       / 
+                      30
+                      h
+                    </Text>
+                  </View>
+                  <View>
+                    <View>
+                      <LinearGradient />
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Γ£ô Target met
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              accessible={true}
+              testID="member-card-user-3"
+            >
+              <View>
+                <View>
+                  <View>
+                    <LinearGradient>
+                      <Text>
+                        BJ
+                      </Text>
+                    </LinearGradient>
+                    <View
+                      testID="member-card-user-3-working-indicator"
+                    >
+                      <View />
+                    </View>
+                  </View>
+                  <View>
+                    <Text>
+                      Bob Johnson
+                    </Text>
+                    <Text>
+                      Working now
+                    </Text>
+                  </View>
+                </View>
+                <View>
+                  <View>
+                    <Text>
+                      Weekly Hours
+                    </Text>
+                    <Text>
+                      20.0
+                       / 
+                      30
+                      h
+                    </Text>
+                  </View>
+                  <View>
+                    <View>
+                      <LinearGradient />
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Below target
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+          <Text>
+            Last updated: 
+            04:00:00 PM
+          </Text>
+        </View>
+      </RCTScrollView>
+    </View>
+
+      93 |       const { getByText } = render(<DashboardScreen />);
+      94 |
+    > 95 |       await waitFor(() => {
+         |                    ^
+      96 |         expect(getByText('2 of 3 working now')).toBeTruthy();
+      97 |       });
+      98 |     });
+
+      at Object.<anonymous> (src/screens/__tests__/DashboardScreen.test.tsx:95:20)
+      at asyncGeneratorStep (node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at Object.<anonymous> (node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+
+  ΓùÅ DashboardScreen ΓÇ║ Header ΓÇ║ should show correct working count when no one is working
+
+    Unable to find an element with text: 0 of 3 working now
+
+    <View>
+      <LinearGradient />
+      <View
+        pointerEvents="none"
+      >
+        <RNSVGSvgView>
+          <RNSVGGroup>
+            <RNSVGDefs>
+              <RNSVGRadialGradient />
+              <RNSVGRadialGradient />
+              <RNSVGRadialGradient />
+            </RNSVGDefs>
+            <RNSVGRect />
+            <RNSVGRect />
+            <RNSVGRect />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+      </View>
+      <RCTScrollView
+        testID="dashboard-screen"
+      >
+        <RCTRefreshControl />
+        <View>
+          <View
+            testID="dashboard-header"
+          >
+            <View>
+              <View>
+                <View>
+                  <RNCMaskedView>
+                    <View
+                      pointerEvents="none"
+                    >
+                      <Text>
+                        Starshape
+                      </Text>
+                    </View>
+                    <LinearGradient>
+                      <Text
+                        style={
+                          {
+                            "opacity": 0,
+                          }
+                        }
+                      >
+                        Starshape
+                      </Text>
+                    </LinearGradient>
+                  </RNCMaskedView>
+                </View>
+              </View>
+              <View>
+                <View>
+                  <View>
+                    <View />
+                    <Text>
+                      Core Projects
+                    </Text>
+                    <View />
+                  </View>
+                  <View>
+                    <Text>
+                      No core projects yet
+                    </Text>
+                    <Text>
+                      Tap + to add a core project, or add one from the Tasks page
+                    </Text>
+                    <View
+                      accessible={true}
+                      testID="add-core-project-cta"
+                    >
+                      <Text>
+                        Add core project
+                      </Text>
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Active tasks
+                      </Text>
+                      <Text>
+                        5
+                      </Text>
+                    </View>
+                    <View>
+                      <Text>
+                        Completed this week
+                      </Text>
+                      <Text>
+                        12
+                      </Text>
+                    </View>
+                    <View>
+                      <Text>
+                        Total weekly hours
+                      </Text>
+                      <Text>
+                        75.0
+                        h
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+          <View>
+            <View>
+              <View />
+              <Text>
+                Team Members
+              </Text>
+              <View />
+            </View>
+            <View
+              accessible={true}
+              testID="member-card-user-1"
+            >
+              <View>
+                <View>
+                  <View>
+                    <LinearGradient>
+                      <Text>
+                        JD
+                      </Text>
+                    </LinearGradient>
+                  </View>
+                  <View>
+                    <Text>
+                      John Doe
+                    </Text>
+                    <Text>
+                      Not working
+                    </Text>
+                  </View>
+                </View>
+                <View>
+                  <View>
+                    <Text>
+                      Weekly Hours
+                    </Text>
+                    <Text>
+                      25.0
+                       / 
+                      30
+                      h
+                    </Text>
+                  </View>
+                  <View>
+                    <View>
+                      <LinearGradient />
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Almost there
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              accessible={true}
+              testID="member-card-user-2"
+            >
+              <View>
+                <View>
+                  <View>
+                    <LinearGradient>
+                      <Text>
+                        JS
+                      </Text>
+                    </LinearGradient>
+                  </View>
+                  <View>
+                    <Text>
+                      Jane Smith
+                    </Text>
+                    <Text>
+                      Not working
+                    </Text>
+                  </View>
+                </View>
+                <View>
+                  <View>
+                    <Text>
+                      Weekly Hours
+                    </Text>
+                    <Text>
+                      30.0
+                       / 
+                      30
+                      h
+                    </Text>
+                  </View>
+                  <View>
+                    <View>
+                      <LinearGradient />
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Γ£ô Target met
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+            <View
+              accessible={true}
+              testID="member-card-user-3"
+            >
+              <View>
+                <View>
+                  <View>
+                    <LinearGradient>
+                      <Text>
+                        BJ
+                      </Text>
+                    </LinearGradient>
+                  </View>
+                  <View>
+                    <Text>
+                      Bob Johnson
+                    </Text>
+                    <Text>
+                      Not working
+                    </Text>
+                  </View>
+                </View>
+                <View>
+                  <View>
+                    <Text>
+                      Weekly Hours
+                    </Text>
+                    <Text>
+                      20.0
+                       / 
+                      30
+                      h
+                    </Text>
+                  </View>
+                  <View>
+                    <View>
+                      <LinearGradient />
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Below target
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+          <Text>
+            Last updated: 
+            04:00:00 PM
+          </Text>
+        </View>
+      </RCTScrollView>
+    </View>
+
+      108 |       const { getByText } = render(<DashboardScreen />);
+      109 |
+    > 110 |       await waitFor(() => {
+          |                    ^
+      111 |         expect(getByText('0 of 3 working now')).toBeTruthy();
+      112 |       });
+      113 |     });
+
+      at Object.<anonymous> (src/screens/__tests__/DashboardScreen.test.tsx:110:20)
+      at asyncGeneratorStep (node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at Object.<anonymous> (node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+
+  ΓùÅ DashboardScreen ΓÇ║ Empty Team ΓÇ║ should handle empty team members array
+
+    Unable to find an element with text: 0 of 0 working now
+
+    <View>
+      <LinearGradient />
+      <View
+        pointerEvents="none"
+      >
+        <RNSVGSvgView>
+          <RNSVGGroup>
+            <RNSVGDefs>
+              <RNSVGRadialGradient />
+              <RNSVGRadialGradient />
+              <RNSVGRadialGradient />
+            </RNSVGDefs>
+            <RNSVGRect />
+            <RNSVGRect />
+            <RNSVGRect />
+          </RNSVGGroup>
+        </RNSVGSvgView>
+      </View>
+      <RCTScrollView
+        testID="dashboard-screen"
+      >
+        <RCTRefreshControl />
+        <View>
+          <View
+            testID="dashboard-header"
+          >
+            <View>
+              <View>
+                <View>
+                  <RNCMaskedView>
+                    <View
+                      pointerEvents="none"
+                    >
+                      <Text>
+                        Starshape
+                      </Text>
+                    </View>
+                    <LinearGradient>
+                      <Text
+                        style={
+                          {
+                            "opacity": 0,
+                          }
+                        }
+                      >
+                        Starshape
+                      </Text>
+                    </LinearGradient>
+                  </RNCMaskedView>
+                </View>
+              </View>
+              <View>
+                <View>
+                  <View>
+                    <View />
+                    <Text>
+                      Core Projects
+                    </Text>
+                    <View />
+                  </View>
+                  <View>
+                    <Text>
+                      No core projects yet
+                    </Text>
+                    <Text>
+                      Tap + to add a core project, or add one from the Tasks page
+                    </Text>
+                    <View
+                      accessible={true}
+                      testID="add-core-project-cta"
+                    >
+                      <Text>
+                        Add core project
+                      </Text>
+                    </View>
+                  </View>
+                  <View>
+                    <View>
+                      <Text>
+                        Active tasks
+                      </Text>
+                      <Text>
+                        0
+                      </Text>
+                    </View>
+                    <View>
+                      <Text>
+                        Completed this week
+                      </Text>
+                      <Text>
+                        0
+                      </Text>
+                    </View>
+                    <View>
+                      <Text>
+                        Total weekly hours
+                      </Text>
+                      <Text>
+                        0.0
+                        h
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+              </View>
+            </View>
+          </View>
+          <View>
+            <View>
+              <View />
+              <Text>
+                Team Members
+              </Text>
+              <View />
+            </View>
+          </View>
+          <Text>
+            Last updated: 
+            01:55:26 PM
+          </Text>
+        </View>
+      </RCTScrollView>
+    </View>
+
+      293 |       const { getByText } = render(<DashboardScreen />);
+      294 |
+    > 295 |       await waitFor(() => {
+          |                    ^
+      296 |         expect(getByText('0 of 0 working now')).toBeTruthy();
+      297 |       });
+      298 |     });
+
+      at Object.<anonymous> (src/screens/__tests__/DashboardScreen.test.tsx:295:20)
+      at asyncGeneratorStep (node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+      at node_modules/@babel/runtime/helpers/asyncToGenerator.js:22:7
+      at Object.<anonymous> (node_modules/@babel/runtime/helpers/asyncToGenerator.js:14:12)
+
+Test Suites: 1 failed, 1 total
+Tests:       4 failed, 15 passed, 19 total
+Snapshots:   0 total
+Time:        6.607 s, estimated 14 s
+Ran all test suites matching DashboardScreen.

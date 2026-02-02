@@ -1,0 +1,53 @@
+
+> starshapeteammanager@1.0.0 type-check
+> tsc --noEmit
+
+App.tsx(8,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+App.tsx(46,9): error TS2322: Type 'FC<TaskDetailScreenProps>' is not assignable to type 'ScreenComponentType<ParamListBase, "TaskDetail"> | undefined'.
+  Type 'FunctionComponent<TaskDetailScreenProps>' is not assignable to type 'FunctionComponent<{}>'.
+    Type '{}' is missing the following properties from type 'TaskDetailScreenProps': route, navigation
+App.tsx(60,9): error TS2322: Type 'FC<CoreProjectDetailScreenProps>' is not assignable to type 'ScreenComponentType<ParamListBase, "CoreProjectDetail"> | undefined'.
+  Type 'FunctionComponent<CoreProjectDetailScreenProps>' is not assignable to type 'FunctionComponent<{}>'.
+    Type '{}' is missing the following properties from type 'CoreProjectDetailScreenProps': route, navigation
+App.tsx(70,9): error TS2322: Type 'FC<TaskDetailScreenProps>' is not assignable to type 'ScreenComponentType<ParamListBase, "TaskDetail"> | undefined'.
+  Type 'FunctionComponent<TaskDetailScreenProps>' is not assignable to type 'FunctionComponent<{}>'.
+    Type '{}' is missing the following properties from type 'TaskDetailScreenProps': route, navigation
+App.tsx(93,9): error TS6133: 'insets' is declared but its value is never read.
+src/components/AddCoreProjectModal.tsx(25,3): error TS6133: 'Shadows' is declared but its value is never read.
+src/components/AddCoreProjectModal.tsx(26,3): error TS6133: 'Gradients' is declared but its value is never read.
+src/components/MemberStatusCard.tsx(25,3): error TS6133: 'dailyThreshold' is declared but its value is never read.
+src/components/MinimalCard.tsx(3,10): error TS6133: 'Colors' is declared but its value is never read.
+src/components/MinimalCard.tsx(3,18): error TS6133: 'BorderRadius' is declared but its value is never read.
+src/components/MinimalCard.tsx(3,41): error TS6133: 'Shadows' is declared but its value is never read.
+src/components/TaskCard.tsx(29,3): error TS6133: 'onDelete' is declared but its value is never read.
+src/components/TimeStatusCard.tsx(2,34): error TS6133: 'Dimensions' is declared but its value is never read.
+src/navigation/BottomTabBar.tsx(2,16): error TS6133: 'Text' is declared but its value is never read.
+src/navigation/BottomTabBar.tsx(4,1): error TS6133: 'LinearGradient' is declared but its value is never read.
+src/screens/__tests__/DashboardScreen.test.tsx(6,27): error TS6133: 'fireEvent' is declared but its value is never read.
+src/screens/__tests__/DashboardScreen.test.tsx(221,9): error TS2349: This expression is not callable.
+  Type 'never' has no call signatures.
+src/screens/__tests__/DashboardScreen.test.tsx(232,13): error TS6133: 'getByTestId' is declared but its value is never read.
+src/screens/__tests__/RulebookScreen.test.tsx(10,1): error TS6133: 'Permission' is declared but its value is never read.
+src/screens/__tests__/TaskDetailScreen.test.tsx(208,26): error TS6133: 'getByText' is declared but its value is never read.
+src/screens/__tests__/TasksScreen.test.tsx(343,11): error TS6133: 'getByText' is declared but its value is never read.
+src/screens/__tests__/TimeTrackingScreen.test.tsx(299,13): error TS6133: 'getByTestId' is declared but its value is never read.
+src/screens/AddRuleScreen.tsx(12,3): error TS6133: 'TouchableOpacity' is declared but its value is never read.
+src/screens/AddTaskScreen.tsx(15,26): error TS2307: Cannot find module '@expo/vector-icons' or its corresponding type declarations.
+src/screens/AddTaskScreen.tsx(22,7): error TS6198: All destructured elements are unused.
+src/screens/AddTaskScreen.tsx(31,13): error TS2339: Property 'initialType' does not exist on type '{}'.
+src/screens/AddTaskScreen.tsx(31,26): error TS2339: Property 'initialProjectId' does not exist on type '{}'.
+src/screens/AddTaskScreen.tsx(119,58): error TS2339: Property 'textMuted' does not exist on type '{ readonly primaryPurple: "#FF7A59"; readonly primaryBlue: "#FF6B4A"; readonly primaryPink: "#FFB84D"; readonly background: "#FAFAFA"; readonly cardBackground: "#FFFFFF"; readonly surface: "#FFFFFF"; ... 29 more ...; readonly spaceAccentOrange: "#FB923C"; }'.
+src/screens/AddTaskScreen.tsx(134,72): error TS2339: Property 'textMuted' does not exist on type '{ readonly primaryPurple: "#FF7A59"; readonly primaryBlue: "#FF6B4A"; readonly primaryPink: "#FFB84D"; readonly background: "#FAFAFA"; readonly cardBackground: "#FFFFFF"; readonly surface: "#FFFFFF"; ... 29 more ...; readonly spaceAccentOrange: "#FB923C"; }'.
+src/screens/AddTaskScreen.tsx(171,33): error TS2740: Type 'ReactElement<any, any>' is missing the following properties from type 'ReactElement<unknown, string | JSXElementConstructor<any>>[]': length, pop, push, concat, and 35 more.
+src/screens/CoreProjectDetailScreen.tsx(211,9): error TS2322: Type '(data: CreateTaskInput) => Promise<void>' is not assignable to type '(data: CreateTaskInput | UpdateTaskInput) => Promise<void>'.
+  Types of parameters 'data' and 'data' are incompatible.
+    Type 'CreateTaskInput | UpdateTaskInput' is not assignable to type 'CreateTaskInput'.
+      Property 'type' is missing in type 'UpdateTaskInput' but required in type 'CreateTaskInput'.
+src/screens/DashboardScreen.tsx(44,9): error TS6133: 'loadTeamStatus' is declared but its value is never read.
+src/screens/StatsScreen.tsx(20,39): error TS6133: 'BorderRadius' is declared but its value is never read.
+src/screens/TimeTrackingScreen.tsx(70,13): error TS7030: Not all code paths return a value.
+src/services/__tests__/DashboardService.test.ts(15,20): error TS6133: 'TaskStatus' is declared but its value is never read.
+src/services/__tests__/DashboardService.test.ts(524,43): error TS6133: 'event' is declared but its value is never read.
+src/services/__tests__/DashboardService.test.ts(542,13): error TS6133: 'mockTeamStatus' is declared but its value is never read.
+src/services/__tests__/DashboardService.test.ts(621,43): error TS6133: 'event' is declared but its value is never read.
+src/services/__tests__/RulebookService.test.ts(367,11): error TS6133: 'mockUser' is declared but its value is never read.

@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "StarshapeTeamManager",
+    "slug": "StarshapeTeamManager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.starshape.teammanager"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "supabaseUrl": "https://ezvivteekniedfqsfbty.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImV6dml2dGVla25pZWRmcXNmYnR5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njk2ODMwNTgsImV4cCI6MjA4NTI1OTA1OH0.4QquOsmSQe_moUuCjWQO2F2VCImS7XGtvCjIagas3Oc",
+      "apiTimeout": "10000"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
